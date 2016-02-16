@@ -1,6 +1,6 @@
 ### Welcome to the ngrinder-csv-analysis wiki
 
-1.将ngrinder 生成的csv文件，放到工程src/main/resources下
+1.将ngrinder 生成的csv文件：output.csv，放到工程src/main/resources下
 
 2.执行src/main/java下ParseCsv.java文件
 
